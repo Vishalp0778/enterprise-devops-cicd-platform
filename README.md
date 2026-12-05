@@ -13,16 +13,19 @@ using modern Devops tools.
 - CI/CD Pipeline
 
 ## Project structure 
-'''text
+```text
 enterprise-devops-cicd-platform/
-├── .github/workflows/
+├── .github/
+│   └── workflows/
 ├── CI/
-├── app/app/
-├── docs/architecture/
+├── app/
+│   └── app/
+├── docs/
+│   └── architecture/
 ├── security/
 ├── Dockerfile
 └── README.md
-'''
+```
 ## Key Features
 - Source code management Using Git and GitHub
 - Automated CI/CD Workflow
